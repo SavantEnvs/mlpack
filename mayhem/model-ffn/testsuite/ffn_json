@@ -1,0 +1,163 @@
+{
+    "model": {
+        "cereal_class_version": 0,
+        "outputLayer": {
+            "cereal_class_version": 0,
+            "reduction": true
+        },
+        "initializeRule": {
+            "cereal_class_version": 0,
+            "lowerBound": -1.0,
+            "upperBound": 1.0
+        },
+        "network": {
+            "cereal_class_version": 0,
+            "value0": {
+                "cereal_class_version": 0,
+                "inputDimensions": [
+                    3
+                ],
+                "outputDimensions": [
+                    2
+                ],
+                "validOutputDimensions": true,
+                "training": false
+            },
+            "value1": {
+                "vecSize": 4,
+                "value0": {
+                    "cereal_class_version": 0,
+                    "smartPointer": {
+                        "polymorphic_id": 2147483649,
+                        "polymorphic_name": "mlpack::Linear<arma::mat>",
+                        "ptr_wrapper": {
+                            "valid": 1,
+                            "data": {
+                                "cereal_class_version": 0,
+                                "value0": {
+                                    "inputDimensions": [
+                                        3
+                                    ],
+                                    "outputDimensions": [
+                                        4
+                                    ],
+                                    "validOutputDimensions": true,
+                                    "training": false
+                                },
+                                "inSize": 3,
+                                "outSize": 4,
+                                "regularizer": {
+                                    "cereal_class_version": 0
+                                }
+                            }
+                        }
+                    }
+                },
+                "value1": {
+                    "smartPointer": {
+                        "polymorphic_id": 2147483650,
+                        "polymorphic_name": "mlpack::ReLU<arma::mat>",
+                        "ptr_wrapper": {
+                            "valid": 1,
+                            "data": {
+                                "cereal_class_version": 0,
+                                "value0": {
+                                    "inputDimensions": [
+                                        4
+                                    ],
+                                    "outputDimensions": [
+                                        4
+                                    ],
+                                    "validOutputDimensions": true,
+                                    "training": false
+                                }
+                            }
+                        }
+                    }
+                },
+                "value2": {
+                    "smartPointer": {
+                        "polymorphic_id": 1,
+                        "ptr_wrapper": {
+                            "valid": 1,
+                            "data": {
+                                "value0": {
+                                    "inputDimensions": [
+                                        4
+                                    ],
+                                    "outputDimensions": [
+                                        2
+                                    ],
+                                    "validOutputDimensions": true,
+                                    "training": false
+                                },
+                                "inSize": 4,
+                                "outSize": 2,
+                                "regularizer": {}
+                            }
+                        }
+                    }
+                },
+                "value3": {
+                    "smartPointer": {
+                        "polymorphic_id": 2147483651,
+                        "polymorphic_name": "mlpack::LogSoftMax<arma::mat>",
+                        "ptr_wrapper": {
+                            "valid": 1,
+                            "data": {
+                                "cereal_class_version": 0,
+                                "value0": {
+                                    "inputDimensions": [
+                                        2
+                                    ],
+                                    "outputDimensions": [
+                                        2
+                                    ],
+                                    "validOutputDimensions": true,
+                                    "training": false
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "inSize": 3,
+            "totalInputSize": 13,
+            "totalOutputSize": 12
+        },
+        "parameters": {
+            "n_rows": "26",
+            "n_cols": "1",
+            "vec_state": "0",
+            "elem": -0.49736436414392495,
+            "elem": -0.9545751227441465,
+            "elem": 0.04128630514698339,
+            "elem": -0.3106593878416245,
+            "elem": -0.4516087927942749,
+            "elem": 0.12206420035278609,
+            "elem": -0.7199210869332504,
+            "elem": 0.08771213501003539,
+            "elem": 0.04383142014353458,
+            "elem": 0.7141545671056426,
+            "elem": -0.0004512799899233366,
+            "elem": -0.16125995189110343,
+            "elem": 0.48856103994310776,
+            "elem": -0.5016637408428348,
+            "elem": -0.5214467583833425,
+            "elem": -0.35987021667542187,
+            "elem": 0.8210017039705411,
+            "elem": -0.6703340340282289,
+            "elem": -0.5089344986790011,
+            "elem": -0.6033606274436352,
+            "elem": 0.43178544305816626,
+            "elem": 0.9356494574318941,
+            "elem": 0.5388632989961459,
+            "elem": -0.8385853013719717,
+            "elem": -0.08015026582872775,
+            "elem": -0.48547634051348445
+        },
+        "inputDimensions": [
+            3
+        ]
+    }
+}

@@ -1,0 +1,9 @@
+project: savantenvs/mlpack
+target: string-encoding
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/string-encoding/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_string_encoding
+    libfuzzer: true
+    timeout: 5

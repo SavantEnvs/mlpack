@@ -1,0 +1,121 @@
+{
+    "model": {
+        "cereal_class_version": 0,
+        "numTrees": 2,
+        "trees": [
+            {
+                "cereal_class_version": 0,
+                "value0": {
+                    "vecSize": 2,
+                    "value0": {
+                        "cereal_class_version": 0,
+                        "smartPointer": {
+                            "ptr_wrapper": {
+                                "valid": 1,
+                                "data": {
+                                    "value0": {
+                                        "vecSize": 0
+                                    },
+                                    "splitDimension": 0,
+                                    "dimensionType": 0,
+                                    "classProbabilities": {
+                                        "n_rows": "2",
+                                        "n_cols": "1",
+                                        "vec_state": "1",
+                                        "elem": 1.0,
+                                        "elem": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "value1": {
+                        "smartPointer": {
+                            "ptr_wrapper": {
+                                "valid": 1,
+                                "data": {
+                                    "value0": {
+                                        "vecSize": 0
+                                    },
+                                    "splitDimension": 0,
+                                    "dimensionType": 1,
+                                    "classProbabilities": {
+                                        "n_rows": "2",
+                                        "n_cols": "1",
+                                        "vec_state": "1",
+                                        "elem": 0.0,
+                                        "elem": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "splitDimension": 0,
+                "dimensionType": 0,
+                "classProbabilities": {
+                    "n_rows": "1",
+                    "n_cols": "1",
+                    "vec_state": "1",
+                    "elem": 7.0
+                }
+            },
+            {
+                "value0": {
+                    "vecSize": 2,
+                    "value0": {
+                        "smartPointer": {
+                            "ptr_wrapper": {
+                                "valid": 1,
+                                "data": {
+                                    "value0": {
+                                        "vecSize": 0
+                                    },
+                                    "splitDimension": 0,
+                                    "dimensionType": 0,
+                                    "classProbabilities": {
+                                        "n_rows": "2",
+                                        "n_cols": "1",
+                                        "vec_state": "1",
+                                        "elem": 1.0,
+                                        "elem": 0.0
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "value1": {
+                        "smartPointer": {
+                            "ptr_wrapper": {
+                                "valid": 1,
+                                "data": {
+                                    "value0": {
+                                        "vecSize": 0
+                                    },
+                                    "splitDimension": 0,
+                                    "dimensionType": 1,
+                                    "classProbabilities": {
+                                        "n_rows": "2",
+                                        "n_cols": "1",
+                                        "vec_state": "1",
+                                        "elem": 0.0,
+                                        "elem": 1.0
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "splitDimension": 0,
+                "dimensionType": 0,
+                "classProbabilities": {
+                    "n_rows": "1",
+                    "n_cols": "1",
+                    "vec_state": "1",
+                    "elem": 6.0
+                }
+            }
+        ],
+        "avgGain": 0.0
+    }
+}

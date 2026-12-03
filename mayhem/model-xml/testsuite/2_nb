@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cereal>
+	<model>
+		<cereal_class_version>1</cereal_class_version>
+		<means>
+			<n_rows>2</n_rows>
+			<n_cols>2</n_cols>
+			<vec_state>0</vec_state>
+			<elem>1.5</elem>
+			<elem>0.5</elem>
+			<elem>11.5</elem>
+			<elem>5.5</elem>
+		</means>
+		<variances>
+			<n_rows>2</n_rows>
+			<n_cols>2</n_cols>
+			<vec_state>0</vec_state>
+			<elem>1.6666666667666667</elem>
+			<elem>0.33333333343333332</elem>
+			<elem>1.6666666667666667</elem>
+			<elem>0.33333333343333332</elem>
+		</variances>
+		<probabilities>
+			<n_rows>2</n_rows>
+			<n_cols>1</n_cols>
+			<vec_state>0</vec_state>
+			<elem>0.5</elem>
+			<elem>0.5</elem>
+		</probabilities>
+		<trainingPoints>8</trainingPoints>
+		<epsilon>1e-10</epsilon>
+	</model>
+</cereal>
+

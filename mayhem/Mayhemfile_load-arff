@@ -1,0 +1,9 @@
+project: savantenvs/mlpack
+target: load-arff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-arff/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_load_arff
+    libfuzzer: true
+    timeout: 5
