@@ -1,0 +1,9 @@
+project: savantenvs/mlpack
+target: model-xml
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/model-xml/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_model_xml
+    libfuzzer: true
+    timeout: 5

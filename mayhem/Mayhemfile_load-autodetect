@@ -1,0 +1,9 @@
+project: savantenvs/mlpack
+target: load-autodetect
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-autodetect/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_load_autodetect
+    libfuzzer: true
+    timeout: 5

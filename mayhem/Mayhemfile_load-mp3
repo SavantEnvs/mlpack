@@ -1,0 +1,11 @@
+project: savantenvs/mlpack
+target: load-mp3
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-mp3/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_load_mp3
+    libfuzzer: true
+    timeout: 5
+    # Two shipped seeds (collectathon, i16) are 16971 bytes; Mayhem's default 8192-byte cap would truncate them.
+    max_length: 65536

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cereal>
+	<model>
+		<cereal_class_version>1</cereal_class_version>
+		<parameters>
+			<n_rows>1</n_rows>
+			<n_cols>3</n_cols>
+			<vec_state>2</vec_state>
+			<elem>-23.470494407067907</elem>
+			<elem>0.89469066231315453</elem>
+			<elem>6.1374582466087979</elem>
+		</parameters>
+		<lambda>0</lambda>
+	</model>
+</cereal>
+

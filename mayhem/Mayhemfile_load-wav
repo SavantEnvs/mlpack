@@ -1,0 +1,9 @@
+project: savantenvs/mlpack
+target: load-wav
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-wav/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_load_wav
+    libfuzzer: true
+    timeout: 5

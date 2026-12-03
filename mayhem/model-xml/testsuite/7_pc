@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cereal>
+	<model>
+		<cereal_class_version>0</cereal_class_version>
+		<maxIterations>1000</maxIterations>
+		<weights>
+			<n_rows>2</n_rows>
+			<n_cols>2</n_cols>
+			<vec_state>0</vec_state>
+			<elem>-1</elem>
+			<elem>-2</elem>
+			<elem>1</elem>
+			<elem>2</elem>
+		</weights>
+		<biases>
+			<n_rows>2</n_rows>
+			<n_cols>1</n_cols>
+			<vec_state>1</vec_state>
+			<elem>5</elem>
+			<elem>-5</elem>
+		</biases>
+	</model>
+</cereal>
+

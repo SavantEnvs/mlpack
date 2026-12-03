@@ -1,0 +1,9 @@
+project: savantenvs/mlpack
+target: load-sparse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/load-sparse/testsuite
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_load_sparse
+    libfuzzer: true
+    timeout: 5

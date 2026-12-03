@@ -1,0 +1,32 @@
+{
+    "model": {
+        "cereal_class_version": 1,
+        "means": {
+            "n_rows": "2",
+            "n_cols": "2",
+            "vec_state": "0",
+            "elem": 1.5,
+            "elem": 0.5,
+            "elem": 11.5,
+            "elem": 5.5
+        },
+        "variances": {
+            "n_rows": "2",
+            "n_cols": "2",
+            "vec_state": "0",
+            "elem": 1.6666666667666668,
+            "elem": 0.3333333334333333,
+            "elem": 1.6666666667666668,
+            "elem": 0.3333333334333333
+        },
+        "probabilities": {
+            "n_rows": "2",
+            "n_cols": "1",
+            "vec_state": "0",
+            "elem": 0.5,
+            "elem": 0.5
+        },
+        "trainingPoints": 8,
+        "epsilon": 1e-10
+    }
+}

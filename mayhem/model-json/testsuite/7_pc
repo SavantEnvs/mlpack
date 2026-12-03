@@ -1,0 +1,22 @@
+{
+    "model": {
+        "cereal_class_version": 0,
+        "maxIterations": 1000,
+        "weights": {
+            "n_rows": "2",
+            "n_cols": "2",
+            "vec_state": "0",
+            "elem": -1.0,
+            "elem": -2.0,
+            "elem": 1.0,
+            "elem": 2.0
+        },
+        "biases": {
+            "n_rows": "2",
+            "n_cols": "1",
+            "vec_state": "1",
+            "elem": 5.0,
+            "elem": -5.0
+        }
+    }
+}
